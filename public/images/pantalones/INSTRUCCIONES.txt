@@ -1,0 +1,9 @@
+Coloca aquí 5 imágenes de pantalones con los siguientes nombres:
+- pantalon1.jpg
+- pantalon2.jpg
+- pantalon3.jpg
+- pantalon4.jpg
+- pantalon5.jpg
+
+Las imágenes deben estar en formato JPG, PNG o WebP.
+

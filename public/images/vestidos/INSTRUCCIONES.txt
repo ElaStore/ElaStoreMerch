@@ -1,0 +1,7 @@
+Coloca aquí 3 imágenes de vestidos con los siguientes nombres:
+- vestido1.jpg
+- vestido2.jpg
+- vestido3.jpg
+
+Las imágenes deben estar en formato JPG, PNG o WebP.
+

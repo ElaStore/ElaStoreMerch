@@ -1,0 +1,7 @@
+Coloca aquí 3 imágenes de faldas con los siguientes nombres:
+- falda1.jpg
+- falda2.jpg
+- falda3.jpg
+
+Las imágenes deben estar en formato JPG, PNG o WebP.
+

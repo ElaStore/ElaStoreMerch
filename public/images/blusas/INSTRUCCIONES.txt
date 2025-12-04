@@ -1,0 +1,7 @@
+Coloca aquí 3 imágenes de blusas con los siguientes nombres:
+- blusa1.jpg
+- blusa2.jpg
+- blusa3.jpg
+
+Las imágenes deben estar en formato JPG, PNG o WebP.
+
